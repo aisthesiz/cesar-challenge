@@ -1,0 +1,47 @@
+:root {
+    --acme-orange-500: 255 96 2; /* #FF6002 */
+    --acme-blue-500: 11 3 120; /* #0B0378 */
+    --acme-yellow-500: 255 206 51; /* #FFCE33 */
+    --acme-purple-500: 188 0 103; /* #BC0067 */
+    --acme-white-100: 255 255 255; /* #FFFFFF */
+    --acme-gray-500: 75 75 75; /* #4B4B4B */
+    --acme-gray-400: 117 117 117; /* #757575 */
+    --acme-gray-300: 217 217 217; /* #D9D9D9 */
+    --acme-gray-200: 245 245 245; /* #F5F5F5 */
+    --acme-gray-100: 250 250 250; /* #FAFAFA */
+
+    --gradient-acme-primary: linear-gradient(90deg, #bc0167 0%, #9a0657 100%);
+
+    --font-sans:
+        "SF Pro", "SF Pro Text", "SF Pro Display", ui-sans-serif, system-ui,
+        -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial,
+        sans-serif;
+
+    --radius-sm: 8px;
+    --radius-md: 12px;
+
+    --space-1: 4px;
+    --space-2: 8px;
+    --space-3: 12px;
+    --space-4: 16px;
+    --space-5: 20px;
+    --space-6: 24px;
+    --space-8: 32px;
+    --space-10: 40px;
+    --space-12: 48px;
+    --space-16: 64px;
+    --space-24: 96px;
+
+    --color-bg: var(--acme-gray-200);
+    --color-fg: var(--acme-gray-500);
+    --color-fg-muted: var(--acme-gray-400);
+    --color-border: var(--acme-gray-300);
+    --color-primary: var(--acme-purple-500);
+    --color-secondary: var(--acme-gray-300);
+    --color-danger: 228 0 124;
+    --color-outline: 234 234 234;
+}
+
+:focus-visible {
+    outline: none;
+}
